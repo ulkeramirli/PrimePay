@@ -12,6 +12,7 @@ import Pricing from "./Components/Pricing";
 import Blog from "./Components/Blog";
 import { Routes, Route } from "react-router-dom";
 
+
 const index = () => {
    const cardsData = [
     {
@@ -68,14 +69,15 @@ const index = () => {
             <Route path="/Blog" element={<Blog />} />
       </Routes>
 
-      <section  className="bg-cover bg-center bg-no-repeat h-[150vh] w-[99vw] flex justify-center items-center mb-[100px]"
-  style={{ backgroundImage: "url('./bcg.png')" }}>
+      <section  className="bg-cover bg-center bg-no-repeat h-[160vh] w-[99vw] flex justify-center items-center mb-[100px]"
+         style={{ backgroundImage: "url('./bcg.png')" }}>
         <div  className="w-[90%] mx-auto">
-          <div className="text-center leading-[80px] mb-[200px]">
+          <div className="text-center leading-[80px] mb-96">
             <h1 className="text-[#231656] text-[80px] font-semibold leading-[80px] text-center md:text-[60px] md:leading-[70px] sm:text-[40px] sm:leading-[50px]">Ready To Launch Your <br />
               Online <span className="text-white">Payment</span> Payment App</h1>
         <p className="text-[#231656] text-[25px] font-semibold font-sans md:text-[20px] sm:text-[18px]">A Simple Yet Modern Solution To Showcase Your App</p>
-            <button className="py-[5px] px-[70px] rounded-full bg-[#231656] text-white cursor-pointer text-[20px] font-semibold md:px-[50px] md:py-[4px] md:text-[18px] sm:px-[30px] sm:py-[3px] sm:text-[16px]">Get Started</button>
+            <button className="px-20 mt-5start index.html
+ rounded-full bg-[#231656] text-white cursor-pointer text-[20px] font-semibold md:px-[50px] md:py-[4px] md:text-[18px] sm:px-[30px] sm:py-[3px] sm:text-[16px]">Get Started</button>
           </div>    
         </div> 
       </section>

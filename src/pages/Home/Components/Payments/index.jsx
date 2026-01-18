@@ -3,7 +3,7 @@ const Payment = () => {
   return (
    
      <div className="w-[90%] mx-auto">
-            <div className='flex flex-col md:flex-row mt-[100px]'>
+            <div className='flex  md:flex-row mt-[100px]'>
         <div className='flex-1 pr-5'>
           <h2 className='text-[#B5B5B5] text-[55px] font-semibold leading-[55px]'>
             Send and receive <br />
@@ -18,8 +18,8 @@ const Payment = () => {
           </p>
           <hr className='h-[2px] w-[530px] bg-[#d8d8d897] my-[30px]' />
           <div className='flex gap-[30px] items-center'>
-            <div className='w-[80px] h-[80px] bg-[#FFC173] rounded-full flex items-center justify-center border-2 border-[#FFC173]'>
-              <div className='text-white text-[20px]' />
+            <div className='w-[80px] h-[80px] bg-[#FFC173] rounded-full flex items-center cursor-pointer justify-center border-2 border-[#FFC173]'>
+              <div className='text-white text-[40px] items-center cursor-pointer' > <img src="./Play.png" alt="play" /></div>
             </div>
             <span className='text-[20px] font-bold leading-[30px] cursor-pointer'>
               Lorem Ipsum Dolor Sit <br />
