@@ -11,7 +11,7 @@ const GetStarted = ({ imageUrl, price, discount, month, description }) => {
           </div>
           <span className="pl-7 text-lg font-semibold text-[#231656]">{discount}</span>
           <p className="text-lg font-normal text-[#4E4E4E] m-4 p-4 bg-white rounded-lg px-15 py-10 text-left leading-10 cursor-pointer hover:underline">{description}</p>
-          <button className="w-full py-5 px-7 bg-[#D7D7D7] text-[#231656] border border-[#2316565b] rounded-full cursor-pointer text-base text-center mt-5 hover:bg-[#231656] hover:text-white hover:border-[#D7D7D7]">Get Started</button>
+          <button className="w-full py-5 px-7 bg-[#231656] text-white rounded-full cursor-pointer text-base text-center mt-5 hover:bg-[#271867]">Get Started</button>
         </div>
       </div>  
       </>
