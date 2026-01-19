@@ -7,7 +7,7 @@ const Header = () => {
      <div className="container flex justify-between  mx-auto ">
         
       <Link to={"/"} className="flex items-end ">
-          <img src="../public/common/Icon.png" alt="PrimePay Icon" className="w-10" />
+          <img src="/primePay.png" alt="PrimePay Icon" className="w-10" />
           <span className="text-indigo-950 font-jost text-2xl font-normal leading-9 text-left ">
             PrimePay.
           </span>
