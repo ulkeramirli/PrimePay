@@ -69,15 +69,14 @@ const index = () => {
             <Route path="/Blog" element={<Blog />} />
       </Routes>
 
-      <section  className="bg-cover bg-center bg-no-repeat h-[160vh] w-[99vw] flex justify-center items-center mb-[100px]"
+      <section  className="bg-cover bg-center bg-no-repeat h-[150vh]  flex justify-center items-center mb-20"
          style={{ backgroundImage: "url('./bcg.png')" }}>
-        <div  className="w-[90%] mx-auto">
-          <div className="text-center leading-[80px] mb-96">
+        <div  className=" mx-auto">
+          <div className=" text-center space-y-4 mb-96">
             <h1 className="text-[#231656] text-[80px] font-semibold leading-[80px] text-center md:text-[60px] md:leading-[70px] sm:text-[40px] sm:leading-[50px]">Ready To Launch Your <br />
               Online <span className="text-white">Payment</span> Payment App</h1>
         <p className="text-[#231656] text-[25px] font-semibold font-sans md:text-[20px] sm:text-[18px]">A Simple Yet Modern Solution To Showcase Your App</p>
-            <button className="px-20 mt-5start index.html
- rounded-full bg-[#231656] text-white cursor-pointer text-[20px] font-semibold md:px-[50px] md:py-[4px] md:text-[18px] sm:px-[30px] sm:py-[3px] sm:text-[16px]">Get Started</button>
+            <button className="px-20 py-5 mt-5 rounded-full bg-[#231656] hover:bg-[#271867]  hover:border-[#D7D7D7] text-white cursor-pointer text-[20px] font-semibold ">Get Started</button>
           </div>    
         </div> 
       </section>
@@ -140,8 +139,8 @@ const index = () => {
 
 
 <div className="w-[90%] mx-auto">
-  <div className="text-center">
-    <h2 className="text-4xl font-semibold text-gray-400 sm:text-3xl md:text-5xl mt-[12%]">
+  <div className="text-center mt-28 mb-10 ">
+    <h2 className="text-5xl font-semibold text-gray-400 sm:text-3xl md:text-5xl ">
       Our payment services <br /> <span className="text-blue-900">worldwide</span>
     </h2>
   </div>
